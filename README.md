@@ -4,6 +4,7 @@
 ```
 // hello, world
 ```
+<img src="assets/readme_header.png" alt="AGNIVESH — Developer, Creator, Builder pixel art banner" width="100%" />
 
 # Hey I'm Agnivesh
 
