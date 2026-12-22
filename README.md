@@ -71,8 +71,8 @@ Currently deep in Django, Linux sysadmin, and generative AI.
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=agniveshtm&theme=neon&hide_border=true&include_all_commits=false&count_private=false" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=agniveshtm&theme=neon&hide_border=true&include_all_commits=false&count_private=false&layout=compact" height="170" alt="Top Languages" />
+<img src="https://raw.githubusercontent.com/agniveshtm/agniveshtm/output/stats.svg" height="170" alt="GitHub Stats" />
+<img src="https://raw.githubusercontent.com/agniveshtm/agniveshtm/output/top-langs.svg" height="170" alt="Top Languages" />
 
 <br/>
 
