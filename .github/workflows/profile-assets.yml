@@ -33,6 +33,22 @@ jobs:
           output_path: dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=agniveshtm&theme=neon&hide_border=true
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=agniveshtm&theme=neon&hide_border=true&layout=compact
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Push all assets to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
